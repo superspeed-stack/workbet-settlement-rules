@@ -1,11 +1,6 @@
 site_name: Справочник правил расчёта рынков БК
 site_description: Практическая документация по сопоставлению правил расчёта ставок в футболе, теннисе, баскетболе и хоккее.
-docs_dir: .
-exclude_docs: |
-  README.md
-  requirements.txt
-  mkdocs.yml
-  .readthedocs.yaml
+docs_dir: docs
 theme:
   name: readthedocs
 nav:
